@@ -16,8 +16,8 @@ function App() {
    {/* <Day3 /> */}
    {/* <ProductList /> */}
    {/* <Day4 /> */}
-   {/* <MiniForm /> */}
-   <UseEffectBasics />
+   <MiniForm />
+   
     </>
   )
 }
